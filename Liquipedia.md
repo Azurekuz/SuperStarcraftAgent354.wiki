@@ -1,0 +1,1 @@
+**Home Portal:** Can be found [here](https://liquipedia.net/starcraft/Portal:StarCraft)
