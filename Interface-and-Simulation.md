@@ -1,0 +1,4 @@
+# Agent Interface Description
+The primary "interface" or API we're utilizing to interface our agent with _StarCraft: Brood War_ is __BWAPI__ or _Broodwar API_ which has a series of functions, object types, and data structures allowing us to represent and interact with game objects and commands in StarCraft. We're using Visual Studio to code and build our project into a .DLL file which is injected into the game.
+# Simulation Interface Description
+We use a custom launcher, _ChaosLauncher_ that injects our .DLL into the StarCraft in order for us to test it. The "simulation" is the actual game itself.
